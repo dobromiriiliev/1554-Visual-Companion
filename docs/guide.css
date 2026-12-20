@@ -1,0 +1,33 @@
+body {
+  --md-primary-fg-color: #0c233e;
+  --md-primary-fg-color--dark: #0a1c33;
+  --md-accent-fg-color: #006d8f;
+  --md-typeset-a-color: #09648b;
+  --md-text-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --md-code-font-family: "SFMono-Regular", Consolas, monospace;
+}
+.md-typeset h1 { color: #102c4b; font-weight: 650; }
+.md-typeset h2 { color: #102c4b; font-weight: 550; }
+.md-typeset a:hover { text-decoration: underline; }
+#shear-demo {
+  background: linear-gradient(112deg, #09192e, #102c4b 60%, #091c34);
+  border-radius: .4rem;
+  color: #f3f8ff;
+  overflow: hidden;
+}
+#shear-demo img, #shear-demo svg { width: 100%; display: block; }
+#shear-demo label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .25rem .7rem;
+  border-top: 1px solid #39638b;
+  padding: .6rem .9rem;
+}
+#shear-demo output {
+  color: #ffd184;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+#shear-demo input { flex: 1 1 7rem; min-width: 6rem; cursor: pointer; accent-color: #58dcfa; }
+#shear-demo input:focus-visible { outline: 2px solid #ffd184; outline-offset: 4px; }

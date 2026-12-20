@@ -8,6 +8,8 @@
 
 The matrix maps every input vector to an output while preserving linear combination structure.
 
+[Try the interactive shear](../index.md#try-a-shear) and predict where the point (1, 2) lands at a factor of −1.
+
 ## Implemented scenes
 
 | Scene | Purpose |

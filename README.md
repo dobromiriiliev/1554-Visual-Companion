@@ -2,7 +2,7 @@
 
 What does a matrix do to the plane? I built **42 Manim scenes** that follow the first chapter of Georgia Tech’s linear algebra course, from the intersection of two lines to transformations of an entire grid.
 
-[**Browse the scenes**](docs/reference/scene-catalog.md) · [Render a scene](#render-a-scene) · [Interactive example](https://dobromiriiliev.github.io/#project-companion)
+[**Try the shear**](https://dobromiriiliev.github.io/1554-Visual-Companion/#try-a-shear) · [Browse all 42 scenes](https://dobromiriiliev.github.io/1554-Visual-Companion/reference/scene-catalog/) · [Render a scene](#render-a-scene) · [Portfolio](https://dobromiriiliev.github.io/#project-companion)
 
 [![A horizontal shear moves the upper right corner of a square from (1, 2) to (3, 2) and leaves the base in place.](docs/visuals/shear.svg)](src/math1554_visuals/chapter01/section_01_08_linear_transformations/scenes.py)
 

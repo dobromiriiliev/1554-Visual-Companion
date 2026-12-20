@@ -1,6 +1,12 @@
 site_name: MATH 1554 Visual Companion
 site_description: Course-synchronous Manim visualizations for linear algebra
+site_url: https://dobromiriiliev.github.io/1554-Visual-Companion/
 repo_name: 1554-Visual-Companion
+repo_url: https://github.com/dobromiriiliev/1554-Visual-Companion
+extra_css:
+  - guide.css
+extra_javascript:
+  - shear.js
 
 # GitHub shows the directory README. MkDocs serves the chapter index at this URL.
 exclude_docs: |
@@ -8,6 +14,9 @@ exclude_docs: |
 
 theme:
   name: material
+  font: false
+  icon:
+    repo: fontawesome/brands/github
   features:
     - navigation.instant
     - navigation.sections
