@@ -2,7 +2,7 @@
 
 Contributions are welcome from students, educators, animators, and software developers.
 
-The canonical contributor guide is [`CONTRIBUTING.md`](../CONTRIBUTING.md) at the repository root. It covers setup, scene design, mathematical-example policy, testing, documentation, and pull-request review.
+The canonical contributor guide is [`CONTRIBUTING.md`](https://github.com/dobromiriiliev/1554-Visual-Companion/blob/main/CONTRIBUTING.md) at the repository root. It covers setup, scene design, mathematical-example policy, testing, documentation, and pull-request review.
 
 ## Fast path
 

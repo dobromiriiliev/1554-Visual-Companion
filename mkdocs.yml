@@ -2,6 +2,10 @@ site_name: MATH 1554 Visual Companion
 site_description: Course-synchronous Manim visualizations for linear algebra
 repo_name: 1554-Visual-Companion
 
+# GitHub shows the directory README. MkDocs serves the chapter index at this URL.
+exclude_docs: |
+  chapter01/README.md
+
 theme:
   name: material
   features:
