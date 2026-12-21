@@ -49,3 +49,23 @@ Start with the [scene authoring guide](docs/scene-authoring.md) and [review rubr
 This independent, course-synchronous project uses the public MATH 1554 notes to order its topics. The examples and animations are original and use Manim Community Edition. The project is not affiliated with or endorsed by Georgia Tech, the course authors, 3Blue1Brown, Grant Sanderson or the Manim Community.
 
 [Attribution](ATTRIBUTION.md) · [MIT license](LICENSE) · [Citation](CITATION.cff) · [Dobromir Iliev](https://github.com/dobromiriiliev)
+
+<!-- dobi-readme:v2 a87988560e3a8e3846245623b534e91415e624f9 355985a5bc4df01d430cf6c0df6363c06ae564a8ea5e522315bdac9519124ff4 -->
+
+## Feature walkthrough
+
+What happens when I ask for a preview of the shear in section 1.8? The command-line tool finds the Python scene, passes it to Manim and opens the rendered video.
+
+[Render command](src/math1554_visuals/cli.py) · [Scene catalog](src/math1554_visuals/catalog.py) · [Shear scene](src/math1554_visuals/chapter01/section_01_08_linear_transformations/scenes.py) · [Portfolio](https://dobromiriiliev.github.io/)
+
+[![The renderer looks up ShearTransformation, uses the low-quality preview flags and opens the resulting movie.](docs/visuals/feature-guide.svg)](src/math1554_visuals/cli.py)
+
+For a quick check, I use low quality and preview mode. Changing the quality affects the render. The transformation stays the same.
+
+### How it works
+
+**Look up the scene** · The section number and class name identify the Python source file. The tool adds that path and the class name to the Manim command.
+
+**Watch one point** · The matrix sends (x, y) to (x + y, y). A point at (1, 2) slides to (3, 2), while every point on the horizontal axis stays put.
+
+<!-- /dobi-readme -->
