@@ -1,12 +1,16 @@
 # MATH 1554 Visual Companion
 
-What does a matrix do to the plane? I built **42 Manim scenes** that follow the first chapter of Georgia Tech’s linear algebra course, from the intersection of two lines to transformations of an entire grid.
+I built **42 animations** in Python and Manim for the first chapter of Georgia Tech’s linear algebra course. A command-line renderer lets students and instructors choose an example by section and scene name, from solving linear systems to transforming an entire grid.
 
-[**Try the shear**](https://dobromiriiliev.github.io/1554-Visual-Companion/#try-a-shear) · [Browse all 42 scenes](https://dobromiriiliev.github.io/1554-Visual-Companion/reference/scene-catalog/) · [Render a scene](#render-a-scene) · [Portfolio](https://dobromiriiliev.github.io/#project-companion)
+[**Try a shear**](https://dobromiriiliev.github.io/1554-Visual-Companion/#try-a-shear) · [All 42 scenes](https://dobromiriiliev.github.io/1554-Visual-Companion/reference/scene-catalog/) · [Render locally](#render-a-scene) · [Portfolio](https://dobromiriiliev.github.io/#project-companion)
 
 [![A horizontal shear moves the upper right corner of a square from (1, 2) to (3, 2) and leaves the base in place.](docs/visuals/shear.svg)](src/math1554_visuals/chapter01/section_01_08_linear_transformations/scenes.py)
 
-In `ShearTransformation`, each point moves horizontally by its height. The top of this square moves two units to the right. Its base stays on the x-axis. The shape changes, but the area stays the same.
+In [`ShearTransformation`](src/math1554_visuals/chapter01/section_01_08_linear_transformations/scenes.py), every point moves horizontally by its height. The top right corner slides from **(1, 2) to (3, 2)**. The base stays fixed, so the square becomes a parallelogram with the same area.
+
+## From course notes to animation
+
+The [course map](course_map.yaml) groups scenes by section. The [catalog](src/math1554_visuals/catalog.py) connects each scene name to its Python file, and the [command-line tool](src/math1554_visuals/cli.py) passes the selected scene and quality setting to Manim. [Catalog tests](tests/test_catalog.py) check that all 42 scenes have distinct names and a description.
 
 ## Render a scene
 
@@ -36,7 +40,7 @@ The last command opens a video from `media/videos/`. Omit `--preview` when rende
 | [1.7 · Independence](docs/chapter01/01-07-linear-independence.md) | When is a vector redundant? | `IndependentVsDependent2D` |
 | [1.8 · Transformations](docs/chapter01/01-08-linear-transformations.md) | Where do the basis vectors go? | `BasisVectorsDetermineTransformation` |
 
-The [course map](course_map.yaml) organizes the scenes by section. The [student guide](docs/for-students.md) and [teaching guide](docs/for-educators.md) suggest ways to use them alongside the notes.
+The [student guide](docs/for-students.md) and [teaching guide](docs/for-educators.md) suggest ways to use them alongside the notes.
 
 ## Contributing
 
